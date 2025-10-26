@@ -1,0 +1,27 @@
+{
+  "name": "movie-express",
+  "version": "1.0.0",
+  "description": "",
+  "main": "app.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "nodemon app.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Kennan-HLTN/Movie-Express-Ken-2327240012.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/Kennan-HLTN/Movie-Express-Ken-2327240012/issues"
+  },
+  "homepage": "https://github.com/Kennan-HLTN/Movie-Express-Ken-2327240012#readme",
+  "dependencies": {
+    "express": "^5.1.0",
+    "mongoose": "^8.19.2",
+    "nodemon": "^3.1.10"
+  }
+}
